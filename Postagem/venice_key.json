@@ -1,6 +1,0 @@
-{
-  "api_key": "VENICE_INFERENCE_KEY_zcGxglOfZouf9kfzmw3mHPJuzdqEXtsQdEUnjeWNzs",
-  "base_url": "https://api.venice.ai/api/v1",
-  "modelo_visao": "qwen3-vl-235b-a22b",
-  "modelo_texto": "venice-uncensored"
-}
